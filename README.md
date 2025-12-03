@@ -260,22 +260,6 @@ Async requests:   ~500 req/s (with 10 concurrent connections)
 Memory overhead:  ~15MB per 10,000 requests with monitoring enabled
 ```
 
-## Contributing
-
-We welcome contributions! Please see [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines.
-
-### Areas We'd Love Help With
-
-- [ ] Additional API endpoint coverage
-- [ ] Webhook support
-- [ ] GraphQL API support
-- [ ] TypeScript/JavaScript version
-- [ ] Go version
-- [ ] More comprehensive examples
-
-## License
-
-MIT License - see [LICENSE](LICENSE) for details.
 
 ## Acknowledgments
 
@@ -290,7 +274,7 @@ Built with:
 **Sarah Schoonmaker**
 - 🔗 [LinkedIn](https://linkedin.com/in/yourprofile)
 - 📧 srschoonmaker@gmail.com
-- 💼 Application & Network Support Engineer with 5+ years experience
+- 💼 Application & Network Support Engineer 
 
 ---
 
